@@ -1,8 +1,8 @@
-# Falsification-First Discovery Protocol
+# Falsification-First Scientific Discovery Protocol
 
-**Falsification-First Discovery Protocol (FFDP)** is a reusable protocol for designing and reviewing scientific discovery agents, benchmarks, and workflows.
+**Falsification-First Scientific Discovery Protocol (FFSDP)** is a reusable protocol for designing and reviewing scientific discovery agents, benchmarks, and workflows.
 
-It treats unverifiable scientific claims as hallucinations by default. Instead of optimizing for plausible narratives, FFDP requires each claim to become a locked, measurable, falsifiable contract that can be tested against hidden validation data, decoys, negative controls, baselines, and calibrated scoring.
+It treats unverifiable scientific claims as hallucinations by default. Instead of optimizing for plausible narratives, FFSDP requires each claim to become a locked, measurable, falsifiable contract that can be tested against hidden validation data, decoys, negative controls, baselines, and calibrated scoring.
 
 ## What It Helps With
 
@@ -42,7 +42,7 @@ Use this protocol when an AI system claims to discover scientific mechanisms, ta
 Example prompt:
 
 ```text
-Apply the Falsification-First Discovery Protocol to critique this discovery agent validation plan.
+Apply the Falsification-First Scientific Discovery Protocol to critique this discovery agent validation plan.
 Focus on leakage, claim contracts, hidden validation, decoys, baselines, and acceptance criteria.
 ```
 

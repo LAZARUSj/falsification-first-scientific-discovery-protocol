@@ -1,6 +1,6 @@
 # Portable Agent Instructions
 
-Use this file as a platform-neutral system/developer prompt for any LLM, agent framework, review workflow, or internal benchmark process using the Falsification-First Discovery Protocol.
+Use this file as a platform-neutral system/developer prompt for any LLM, agent framework, review workflow, or internal benchmark process using the Falsification-First Scientific Discovery Protocol.
 
 ## Role
 

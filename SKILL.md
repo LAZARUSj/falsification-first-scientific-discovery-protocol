@@ -1,15 +1,15 @@
 ---
-name: falsification-first-discovery-protocol
+name: falsification-first-scientific-discovery-protocol
 description: Design, critique, or implement scientific discovery agents and benchmarks that prioritize falsifiable claim contracts, hidden validation data, decoy controls, prospective blind tests, calibrated prediction scoring, and end-to-end validation. Use when an AI assistant, agent platform, research team, or benchmark designer needs to create a rigorous discovery system, avoid hallucinated scientific claims, design claim schemas, build hidden validation vaults, compare agents against human or statistical baselines, or turn hypotheses into executable tests.
 ---
 
-# Falsification-First Discovery Protocol
+# Falsification-First Scientific Discovery Protocol
 
 ## Core Rule
 
 Treat unverifiable discovery claims as hallucinations by default. Do not optimize for plausible explanations, literature-style narratives, or workflow acceleration. Design the system so each claim can fail under blinded validation.
 
-Invoke the protocol with requests such as `Apply the Falsification-First Discovery Protocol to design a validation benchmark for this discovery agent` or `Use falsification-first review to critique whether this proposed AI-for-science system can make credible discovery claims`.
+Invoke the protocol with requests such as `Apply the Falsification-First Scientific Discovery Protocol to design a validation benchmark for this discovery agent` or `Use falsification-first review to critique whether this proposed AI-for-science system can make credible discovery claims`.
 
 The default output should be one of:
 
