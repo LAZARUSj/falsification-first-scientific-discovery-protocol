@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If this protocol informs your work, please cite this repository."
+title: "Falsification-First Scientific Agent Protocol"
+type: software
+authors:
+  - family-names: "Zhang"
+    given-names: "Wenjie"
+repository-code: "https://github.com/LAZARUSj/falsification-first-scientific-agent-protocol"
+url: "https://github.com/LAZARUSj/falsification-first-scientific-agent-protocol"
+abstract: "A platform-neutral protocol for falsifiable scientific discovery claims, hidden validation, decoy controls, calibrated scoring, and independent evidence."
+keywords:
+  - "AI for science"
+  - "scientific agents"
+  - "falsifiability"
+  - "hidden validation"
+  - "benchmarking"
